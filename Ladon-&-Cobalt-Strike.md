@@ -1,8 +1,8 @@
 ### Ladon5.5 20191109 wiki update 20191114
 ### 前言
 Ladon 5.5支持Cobalt Strike,内置28个功能模块<br>
-加载脚本K8Ladon.cna,通过Ladon help查看用法<br>
-https://github.com/k8gege/K8LadonAggressor<br>
+加载脚本Ladon.cna,通过Ladon help查看用法<br>
+
 ### 应用场景
 CS命令行下扫描目标内网,无需代理转发扫描收集信息、密码爆破等<br>
 跳板扫描外网资产(即无需代理直接通过在控机器扫描其它目标资产)<br>
