@@ -1,7 +1,5 @@
-![](https://k8gege.github.io/k8img/Ladon/Dragon.gif)
+![](https://k8gege.github.io/k8img/Ladon/Dragon.jpg)
 Welcome to the Ladon wiki!
-# Ladon 5.5 20191109   
-# Readme Update 20191111
 
 [![Author](https://img.shields.io/badge/Author-k8gege-blueviolet)](https://github.com/k8gege) 
 [![Ladon](https://img.shields.io/badge/Ladon-5.5-yellowgreen)](https://github.com/k8gege/Ladon) 
