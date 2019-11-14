@@ -13,9 +13,15 @@
 ### Cobalt Strike
 <img src=https://k8gege.github.io/k8img/Ladon/CS_Ladon.gif></img>
 ### 使用说明
-https://github.com/k8gege/Ladon/wiki<br>
-https://github.com/k8gege/Ladon/wiki/Ladon-Usage<br>
-https://github.com/k8gege/Ladon/wiki/Ladon-&-Cobalt-Strike<br>
+
+ID | 主题 |  URL 
+-|-|-
+1 | Ladon文档主页 | https://github.com/k8gege/Ladon/wiki<br>
+2 | Ladon用法详解 | https://github.com/k8gege/Ladon/wiki/Ladon-Usage<br>
+3 | Cobalt Strike | https://github.com/k8gege/Ladon/wiki/Ladon-&-Cobalt-Strike<br>
+4 | Exp生成器使用 | https://github.com/k8gege/Ladon/wiki/LadonExp-Usage
+5 | 高度自定义插件 | https://github.com/k8gege/Ladon/wiki/Ladon-Diy-Moudle
+6 | 外部模块参考使用 | https://github.com/k8gege/K8CScan/wiki
 ### 源码编译
 git clone https://github.com/k8gege/Ladon.git<br>
 使用VS2012或以上版本分别编译.net 3.5、4.0版本EXE<br>
@@ -181,11 +187,11 @@ ID | 模块名称 |  功能说明
 	中级用法INI文件配置调用任意程序、系统命令、各种语言现成EXP的批量利用<br>
 	高级用法Exp生成器一键生成Poc，使用各种语言编写插件扩展Ladon扫描能力。<br>
 
-### 外置插件模块(9)
+### 外部插件模块(9)
 
 ID | 模块类型 |  功能说明  
 -|-|-
-1 | 漏洞扫描 | CVE 2019-0708 Windows Rdp 3389远程代码执行<br>
+1 | 漏洞扫描 | CVE 2019-0708 Windows Rdp 3389漏洞批量检测<br>
 2 | 漏洞利用 | ThinkPHP 5.0.22 5.1.29 RCE GetShell Exploit<br>
 3 | 漏洞利用 | CVE-2019-9621 Zimbra GetShell Exploit<br>
 4 | 漏洞利用 |CVE-2019-0604 SharePoint GetShell Exploit<br>
@@ -195,6 +201,7 @@ ID | 模块类型 |  功能说明
 8 | 命令执行 | INI调用外部程序命令批量Linux上控<br>
 9 | 命令执行 | INI调用外部程序命令批量Windowns上控<br>
 
+文档参考Cscan: https://github.com/k8gege/K8CScan/wiki
 
 ## 中级用法
 
@@ -280,7 +287,3 @@ http://192.168.1.8:7001/console weblogic k8gege<br>
 因Rar压缩包只需一个密码,故只需pass.txt,注意中文密码需将txt保存为Ansi编码<br>
 命令: Ladon test.rar RarScan<br>
 
-## 未完待续...
-1 EXP生成器使用<br>
-2 各种语言插件编写<br>
-可先参考Cscan: https://github.com/k8gege/K8CScan/wiki<br>
