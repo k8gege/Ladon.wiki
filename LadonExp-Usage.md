@@ -65,4 +65,4 @@ Result勾选替换换行为空格<br>
 执行结果返回机器IP以及利用结果(执行whoami当前用户)<br>
 ![](https://github.com/k8gege/K8CScan/blob/master/ExpGenerator/Demo/PhpStudyCscan.png)
 ### 0x005 下载
-https://github.com/k8gege/Ladon/blob/master/LadonExp.exe
+https://github.com/k8gege/Ladon/raw/master/LadonExp.exe
