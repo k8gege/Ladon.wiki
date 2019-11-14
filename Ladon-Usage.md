@@ -60,8 +60,8 @@ Ladon默认扫描通过ICMP探测存活IP,再加载模块,大部份内网代理�
 ### 0x008 调用其它DLL
 调用同Scan.exe,运行Ladon即可，编写DLL请参考对应例子源码<br>
 Delphi编写的DLL名称descan.dll<br>
-VC 6.0编写的DLL名称vLadon.dll<br>
-C# NET编写的DLL名称netscan.dll,内存加载效率高，可改成任意名称通过参数加载<br>
+VC 6.0编写的DLL名称vcscan.dll<br>
+C# NET编写的DLL名称LadonPoc.dll,内存加载效率高，可改成任意名称通过参数加载<br>
 例子: https://github.com/k8gege/K8Cscan/tree/master/Example
 
 ### 0x009 调用PowerShell
@@ -102,30 +102,35 @@ Ladon Web Exp生成器包含4种提交方法Get/Post/Put/Delete,支持15个Http�
 
 ### 0x014 查看帮助
 命令: Ladon help 或Ladon /? 或 Ladon --help 或Ladon -help<br><br>
-Ladon 5.4<br>
+Ladon 5.5<br>
 By K8gege<br>
 Usage:<br>
 Ladon<br>
 Ladon IP<br>
 Ladon IP ScanType<br>
-Ladon nocheck<br>
-Ladon nocheck ip<br>
-Ladon nocheck IP ScanType<br>
+Ladon noping<br>
+Ladon noping ip<br>
+Ladon noping IP ScanType<br>
 <br>
 IP: [ip ip/24 ip/26 ip/8]<br>
 ScanType:(Discover/Crack/Encode/Exploit)<br>
-[OnlineIP OnlinePC OSscan CiscoScan]<br>
-[WebScan WebScan2 SameWeb UrlScan WhatCMS WebDir SubDomain HostIP DomainIP]<br>
-[MS17010 WeblogicPoc WeblogicExp PhpStudyPoc ActiveMQPoc]<br>
-[FtpScan WmiScan IpLadon SmbScan MysqlScan MssqlScan OracleScan SSHscan]<br>
+[OnlineIP OnlinePC OsScan PortScan CiscoScan]<br>
+[WebScan SameWeb UrlScan WhatCMS WebDir SubDomain HostIP DomainIP]<br>
+[MS17010 WeblogicPoc WeblogicExp PhpStudyPoc TomcatPoc Struts2Poc TomcatExp Acti<br>
+vemqPoc]<br>
+[FtpScan WmiScan IpcScan SmbScan VncScan]<br>
+[MysqlScan MssqlScan OracleScan SshScan WeblogicScan RarScan]<br>
 [EnumMSSQL EnumShare]<br>
 [EnHex DeHex EnBase64 DeBase64]<br>
 Txt load order<br>
 ip24.txt > ip16.txt > ip.txt > url.txt > domain.txt > host.txt > str.txt<br>
 Moudle load order<br>
-netscan.exe > netscan.dll > psscan.ps1 > vLadon.dll > descan.dll > Ladon.ini<br>
-Example: Ladon 192.168.1.8 OnlinePC<br>
+netscan.dll > netscan.exe > psscan.ps1 > vcscan.dll > descan.dll > Ladon.ini<br>
 Example: Ladon 192.168.1.8/24 OnlinePC<br>
+Example: Ladon 192.168.1.8/24 *.ini<br>
+Example: Ladon 192.168.1.8/24 *.ps1<br>
+Example: Ladon 192.168.1.8/24 *.dll(c#)<br>
+Example: Ladon 192.168.1.8/24 *.exe(c#)
 <br>
 ### 为什么说Ladon使用非常简单?
 虽然Ladon功能丰富多样,但使用却非常简单,任何人都能轻易上手<br>
