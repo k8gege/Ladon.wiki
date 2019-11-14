@@ -92,12 +92,12 @@ Ladon目录下需含有user.txt和pass.txt，否则无法进行密码爆破<br>
 
 ### 0x012 Cobalt Strike
 CS下Ladon与exe用法一致，以下链接包含全部功能演示<br>
-https://github.com/k8gege/K8Cscan/wiki/5.Cobalt-Strike<br>
+https://github.com/k8gege/Ladon/wiki/Ladon-&-Cobalt-Strike<br>
 
 ### 0x013 Exp生成器
 Ladon Web Exp生成器包含4种提交方法Get/Post/Put/Delete,支持15个Http协议参数。<br>
 用户无需编程能力，填写HTTP参数即可生成Web漏洞POC，快速扩展Ladon扫描能力。<br>
-使用教程: [https://github.com/k8gege/K8Cscan/wiki/7.Exploit-Generator](https://github.com/k8gege/K8Cscan/wiki/7.Exploit-Generator)<br>
+使用教程: [https://github.com/k8gege/Ladon/wiki/LadonExp-Usage](https://github.com/k8gege/Ladon/wiki/LadonExp-Usage)<br>
 例子: [ActiveMQ GetShell Exploit](https://github.com/k8gege/K8Cscan/wiki/%E6%BC%8F%E6%B4%9E%E5%88%A9%E7%94%A8-CVE-2016-3088-ActiveMQ-GetShell-Exploit)
 
 ### 0x014 查看帮助
@@ -116,8 +116,7 @@ IP: [ip ip/24 ip/26 ip/8]<br>
 ScanType:(Discover/Crack/Encode/Exploit)<br>
 [OnlineIP OnlinePC OsScan PortScan CiscoScan]<br>
 [WebScan SameWeb UrlScan WhatCMS WebDir SubDomain HostIP DomainIP]<br>
-[MS17010 WeblogicPoc WeblogicExp PhpStudyPoc TomcatPoc Struts2Poc TomcatExp Acti<br>
-vemqPoc]<br>
+[MS17010 WeblogicPoc WeblogicExp PhpStudyPoc TomcatPoc Struts2Poc TomcatExp ActivemqPoc]<br>
 [FtpScan WmiScan IpcScan SmbScan VncScan]<br>
 [MysqlScan MssqlScan OracleScan SshScan WeblogicScan RarScan]<br>
 [EnumMSSQL EnumShare]<br>
