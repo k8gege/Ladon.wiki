@@ -17,11 +17,13 @@
 ID | 主题 |  URL 
 -|-|-
 1 | Ladon文档主页 | https://github.com/k8gege/Ladon/wiki<br>
-2 | Ladon用法详解 | https://github.com/k8gege/Ladon/wiki/Ladon-Usage<br>
+2 | 基础用法详解 | https://github.com/k8gege/Ladon/wiki/Ladon-Usage<br>
 3 | Cobalt Strike | https://github.com/k8gege/Ladon/wiki/Ladon-&-Cobalt-Strike<br>
 4 | Exp生成器使用 | https://github.com/k8gege/Ladon/wiki/LadonExp-Usage
 5 | 高度自定义插件 | https://github.com/k8gege/Ladon/wiki/Ladon-Diy-Moudle
 6 | 外部模块参考 | https://github.com/k8gege/K8CScan/wiki
+7 | PowerShell | PowerShell版Ladon.ps1正在测试,请稍候...
+8 | 跨平台使用 | 目前有python版的Cscan但功能少，后续可能通过mono跨平台
 ### 源码编译
 git clone https://github.com/k8gege/Ladon.git<br>
 使用VS2012或以上版本分别编译.net 3.5、4.0版本EXE<br>
