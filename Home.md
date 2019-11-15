@@ -24,7 +24,7 @@ ID | 主题 |  URL
 4 | Exp生成器使用 | https://github.com/k8gege/Ladon/wiki/LadonExp-Usage
 5 | 高度自定义插件 | https://github.com/k8gege/Ladon/wiki/Ladon-Diy-Moudle
 6 | 外部模块参考 | https://github.com/k8gege/K8CScan/wiki
-7 | PowerLadon | https://github.com/k8gege/Ladon/wiki/PowerLadon-Usage
+7 | PowerShell | https://github.com/k8gege/Ladon/wiki/Ladon-&-PowerShell
 8 | 跨平台使用 | 目前有python版的Cscan但功能少，后续可能通过mono跨平台
 9 | 漏洞演示视频 | https://github.com/k8gege/K8CScan/tree/master/Video
 
@@ -294,7 +294,7 @@ http://192.168.1.8:7001/console weblogic k8gege<br>
 因Rar压缩包只需一个密码,故只需pass.txt,注意中文密码需将txt保存为Ansi编码<br>
 命令: Ladon test.rar RarScan<br>
 
-## PowerLadon
+## PowerShell
 PowerLadon完美兼容win7-win10 PowerShell，对于不支持.net程序插件化的远控，可使用<br>
 PowerShell版,也可CMD命令行下远程加载内存实现无文件扫描，模块加载后用法和EXE一致。<br>
 
@@ -321,4 +321,4 @@ PowerShell版,也可CMD命令行下远程加载内存实现无文件扫描，模
 ```
 <img src=https://k8gege.github.io/k8img/Ladon/ps/CmdPSRemoteLadon.gif></img>
 
-End!!!
+End
