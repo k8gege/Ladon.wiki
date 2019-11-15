@@ -1,6 +1,6 @@
 ### 简介
-> PowerLadon完美兼容win7-win10 PowerShell，对于不支持.net程序插件化的远控，可使用PowerShell版,
-也可CMD命令行下远程加载内存实现无文件扫描，模块加载后用法和EXE一致。
+PowerLadon完美兼容win7-win10 PowerShell，对于不支持.net程序插件化的远控，可使用<br>
+PowerShell版,也可CMD命令行下远程加载内存实现无文件扫描，模块加载后用法和EXE一致。<br>
 
 ### 用法
 #### 0x001 PowerShell本地加载<br>
