@@ -1,5 +1,6 @@
-### 运行环境
-Ladon.ps1完美兼容win7-win10 PowerShell，不看版本可远程加载实现无文件渗透<br>
+### 简介
+PowerLadon完美兼容win7-win10 PowerShell，无需指定.net或PowerShell版本<br>
+对于不支持.net程序集的远控，可使用PowerShell版,也可远程加载实现无文件渗透<br>
 
 #### 0x001 PowerShell本地加载<br>
 ```bash
