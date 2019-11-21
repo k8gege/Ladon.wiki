@@ -80,8 +80,8 @@ Example: Ladon 192.168.1.8/24 WhatCMS<br>
 url.txt指定站点或批量站点扫描,也可扫描整个C段部分web端口对应CMS
 ![](https://k8gege.github.io/k8img/Ladon/cs/CS_WhatCMS.gif)
 ### 19.IpLadon Windows密码爆破(Wmi被拒绝时可尝试Ipc)
-Example: Ladon 192.168.1.8/24 IpLadon<br>
-![](https://k8gege.github.io/k8img/Ladon/cs/CS_IpLadon.gif)
+Example: Ladon 192.168.1.8/24 IpcScan<br>
+![](https://k8gege.github.io/k8img/Ladon/cs/CS_IpcScan.gif)
 ### 20.WebScan2 Web信息扫描含CMS识别
 Example: Ladon 192.168.1.8/24 WebScan2<br>
 url.txt指定站点或批量站点扫描,也可扫描整个C段中Web信息
