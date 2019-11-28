@@ -7,7 +7,7 @@ Example: Ladon 192.168.1.8/24 EnumMSSQL<br>
 >你使用老外的东西，翻译一下，能说明你技术牛B吗？英文好不等于技术一定好，最多不需借助翻译看文章<br>
 >何况使用工具就几个参数，英文不好的人，照样可以轻松使用，只有蠢到不会用的人，就拿英文不好当借口<br>
 
-PS: 这里只是说PowerUpSql的兼容性不好，并没说它的功能不好哦，有些人可不要偷换概念，只是打比方<br>
+PS: 这里只是说PowerUpSql的兼容性不好，并没说它的功能不好哦，可不要偷换概念，只是打比方<br>
 
 ![](https://k8gege.github.io/k8img/Ladon/cs/CS_EnumMSSQL.gif)
 ![](https://k8gege.github.io/k8img/Ladon/exe/EnumMSSQL.gif)
