@@ -10,8 +10,10 @@
 [![GitHub license](https://img.shields.io/github/license/k8gege/Ladon)](https://github.com/k8gege/Ladon)
 
 
-### Ladon 5.5
+### Ladon
 <img src=https://k8gege.github.io/k8img/Ladon/Ladon.gif></img>
+### LadonGUI
+<img src=https://k8gege.github.io/k8img/Ladon/LadonGUI.gif></img>
 ### Cobalt Strike
 <img src=https://k8gege.github.io/k8img/Ladon/CS_Ladon.gif></img>
 ### PowerLadon
@@ -365,4 +367,4 @@ https://github.com/k8gege/Ladon/raw/master/Moudle_Demo.rar
 
 ### 注本页面的教程并不是很全，详情请看WIKI,我会慢慢完善
 
-#### [Top](#wiki)
+#### [Top](#readme)
