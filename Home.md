@@ -122,13 +122,13 @@ Ladon采用C#研发，程序体积很小500K左右，即便马不行也能上传
 
 ID | 模块名称 |  功能说明  | 返回结果
 -|-|-|-
-1 | OnlinePC | 存活主机扫描 | 存活IP、Mac地址、机器名
-2 | OnlineIP | 仅存活主机IP | 存活IP
+1 | [OnlinePC](https://github.com/k8gege/Ladon/wiki/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86-%E5%AD%98%E6%B4%BB%E4%B8%BB%E6%9C%BA%E6%89%AB%E6%8F%8F) | 存活主机扫描 | 存活IP、Mac地址、机器名
+2 | [OnlineIP](https://github.com/k8gege/Ladon/wiki/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86-%E5%AD%98%E6%B4%BB%E4%B8%BB%E6%9C%BA%E6%89%AB%E6%8F%8F) | 仅存活主机IP | 存活IP
 3 | UrlScan  | URL域名扫描 | 同服URL（不验证IP、域名、Web标题）
 4 | SameWeb  | 同服域名扫描 | 同服URL（验证IP、域名、Web标题）
 5 | WebScan  | Web信息扫描 | 存活IP、主机名、Banner、Web标题
 6 | WebDir  | 后台目录扫描 | 地址、HTTP状态
-7 | SubDomain  | 子域名爆破 | 子域名 (可用DomainIP/HostIP解析)
+7 | [SubDomain](https://github.com/k8gege/Ladon/wiki/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86-%E5%AD%90%E5%9F%9F%E5%90%8D%E7%88%86%E7%A0%B4)  | 子域名爆破 | 子域名 (可用DomainIP/HostIP解析)
 8 | DomainIP  | 域名解析IP | 域名、IP
 9 | HostIP  | 主机名转IP | IP、域名
 
@@ -140,7 +140,7 @@ ID | 模块名称 |  功能说明  | 返回结果
 
 ID | 模块名称 |  功能说明  | 返回结果
 -|-|-|-
-1 | OsScan  |  操作系统版本探测 | 存活IP、机器名、操作系统
+1 | [OsScan](https://github.com/k8gege/Ladon/wiki/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86-%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E6%8E%A2%E6%B5%8B)  |  操作系统版本探测 | 存活IP、机器名、操作系统
 2 | PortScan  | 端口扫描含Banner | 主机名、开放端口、服务识别、Banner、Web标题
 3 | WhatCMS  |  75种Web指纹识别 | URL、CMS版本、登陆页面、中间件等
 4 | CiscoScan  | 思科设备扫描 | 存活IP、设备型号、主机名、Boot、硬件版本
@@ -155,19 +155,19 @@ ID | 模块名称 |  功能说明  | 返回结果
 例子: Ladon 192.168.1.8:22 SshScan (指定端口)<br>
 例子: Ladon test.rar RarScan<br>
 
-ID | 模块名称 |  功能说明  | 返回结果
--|-|-|-
-1 | WmiScan  |  Wmi密码爆破(Windowns) | 检测状态以及正确密码日志
-2 | IpcScan  |  Ipc密码爆破(Windows) | 检测状态以及正确密码日志
-3 | SmbScan  |  SMB密码爆破(Windows) | 检测状态以及正确密码日志
-4 | SshScan  |  SSH密码爆破(Linux) | 检测状态以及正确密码日志
-5 | MssqlScan  | Mssql数据库密码爆破 | 检测状态以及正确密码日志
-6 | OracleScan  | Oracle数据库密码爆破 | 检测状态以及正确密码日志
-7 | MysqlScan  | Mysql数据库密码爆破 | 检测状态以及正确密码日志
-8 | WeblogicScan | Weblogic后台密码爆破 | 检测状态以及正确密码日志
-9 | VncScan  |  VNC远程桌面密码爆破 | 检测状态以及正确密码日志
-10 | FtpScan  |  Ftp服务器密码爆破 | 检测状态以及正确密码日志
-11 | RarScan  |  Rar压缩包密码爆破 | 检测状态以及正确密码日志
+ID | 模块名称 |  功能说明  | 返回结果 | 依赖
+-|-|-|-|-
+1 | WmiScan  |  Wmi密码爆破(Windowns) | 检测状态以及正确密码日志 | 
+2 | IpcScan  |  Ipc密码爆破(Windows) | 检测状态以及正确密码日志 | 
+3 | SmbScan  |  SMB密码爆破(Windows) | 检测状态以及正确密码日志 | SharpCifs.dll
+4 | SshScan  |  SSH密码爆破(Linux) | 检测状态以及正确密码日志 | Renci.SshNet.dll
+5 | MssqlScan  | Mssql数据库密码爆破 | 检测状态以及正确密码日志 | 
+6 | OracleScan  | Oracle数据库密码爆破 | 检测状态以及正确密码日志 | DDTek.Oracle.dll
+7 | MysqlScan  | Mysql数据库密码爆破 | 检测状态以及正确密码日志  | MySql.Data.dll
+8 | WeblogicScan | Weblogic后台密码爆破 | 检测状态以及正确密码日志 | 
+9 | VncScan  |  VNC远程桌面密码爆破 | 检测状态以及正确密码日志  | VncSharp.dll
+10 | FtpScan  |  Ftp服务器密码爆破 | 检测状态以及正确密码日志 | 
+11 | RarScan  |  Rar压缩包密码爆破 | 检测状态以及正确密码日志  | Rar.exe
 12 | [TomcatScan](https://github.com/k8gege/Ladon/wiki/%E5%AF%86%E7%A0%81%E7%88%86%E7%A0%B4-TomcatScan%E6%A8%A1%E5%9D%97Tomcat%E5%90%8E%E5%8F%B0%E7%99%BB%E9%99%86%E5%BC%B1%E5%8F%A3%E4%BB%A4%E6%A3%80%E6%B5%8B)  |  Tomcat后台登陆密码爆破 | 检测状态以及正确密码日志
 13 | [HttpBasicScan](https://github.com/k8gege/Ladon/wiki/%E5%AF%86%E7%A0%81%E7%88%86%E7%A0%B4-HttpBasicScan%E6%A8%A1%E5%9D%97phpMyAdmin%E5%BC%B1%E5%8F%A3%E4%BB%A4%E6%A3%80%E6%B5%8B)  | HttpBasic401认证密码爆破 | 检测状态以及正确密码日志
 
@@ -179,7 +179,7 @@ ID | 模块名称 |  功能说明  | 返回结果
 
 ID | 模块名称 |  功能说明  
 -|-|-
-1 | MS17010   | SMB漏洞检测(CVE-2017-0143/CVE-2017-0144/CVE-2017-0145/CVE-2017-0146/CVE-2017-0148)<br>
+1 | [MS17010](https://github.com/k8gege/Ladon/wiki/%E6%BC%8F%E6%B4%9E%E6%89%AB%E6%8F%8F-MS17010%E6%BC%8F%E6%B4%9E%E6%A3%80%E6%B5%8B)   | SMB漏洞检测(CVE-2017-0143/CVE-2017-0144/CVE-2017-0145/CVE-2017-0146/CVE-2017-0148)<br>
 2 | WeblogicPoc | Weblogic漏洞检测(CVE-2019-2725/CVE-2018-2894)<br>
 3 | PhpStudyPoc |  PhpStudy后门检测(phpstudy 2016/phpstudy 2018)<br>
 4 | ActivemqPoc |  ActiveMQ漏洞检测(CVE-2016-3088) <br>
@@ -224,11 +224,11 @@ ID | 功能 | 实现语言 | 功能说明
 
 ### 批量扫描
 0x001 参数 ip/24 ip/16 ip/8<br>
-```bash
-Ladon 192.168.1.8/24 OnlinePC 或 Ladon 192.168.1.8/16 OnlinePC
-```
+命令: Ladon 192.168.1.8/24 OnlinePC<br>
+
 0x002 文件 ip.txt ip24.txt ip16.txt url.txt host.txt domain.txt str.txt<br>
 程序根目录下创建对应文件即可,如批量扫描多个ip使用ip.txt,批量扫多个C段使用ip24.txt<br>
+无需指定txt程序会自动加载文件进行扫描,如扫描存活主机只需命令: Ladon OnlinePC<br>
 
 ### 禁ping扫描
 默认扫描会先通过icmp扫描主机是否存活，当使用工具转发内网<br>
@@ -238,6 +238,13 @@ Ladon noping 192.168.1.8/24<br>
 Ladon noping 192.168.1.8/24 MS17010<br>
 
 ### 配置INI调用任意程序或命令脚本
+适用场景，需调用相关命令或第三方工具进行批量操作<br>
+或者有新的POC，但来不及或无法写成DLL来调用时<br>
+很多第3方工具不支持批量或者说根本不支持批量网段<br>
+而Ladon不只限于批量IP、URL、IP段、任意内容等<br>
+是紧急情况下最适合用于验证内网是否存在漏洞工具<br>
+新的漏洞来时你能调好POC就不错了，批量更要时间<br>
+
 1  调用系统ping命令进行存活主机探测
 ping.ini<br>
 [Ladon]<br>
@@ -338,5 +345,22 @@ PowerShell版,也可CMD命令行下远程加载内存实现无文件扫描，模
 > powershell "IEX (New-Object Net.WebClient).DownloadString('http://192.168.1.5:800/Ladon.ps1'); Ladon OnlinePC"
 ```
 <img src=https://k8gege.github.io/k8img/Ladon/ps/CmdPSRemoteLadon.gif></img>
+
+### 高级用法
+Ladon最初的设计就是一款扫描框架，为了方便才内置功能<br>
+毕竟需要使用一个功能就得在目标多上传一个文件是顶麻烦的<br>
+不像MSF框架和模块多大都无所谓，因为你只是在本地使用<br>
+为了让大家都可以自定义模块，Ladon插件支持多种编程语言<br>
+最菜可通过INI配置插件，了解HTTP可通过EXP生成器生成POC<br>
+懂得编程可使用C#、Delphi、VC编写DLL，PowerShell脚本<br>
+
+#### 0x001 Exp生成器
+EXP生成器教程: https://github.com/k8gege/Ladon/wiki/LadonExp-Usage<br>
+
+#### 0x002 自己编写插件
+自定义模块教程: https://github.com/k8gege/Ladon/wiki/Ladon-Diy-Moudle<br>
+
+
+### 注本页面的教程并不是很全，详情请看WIKI,我会慢慢完善
 
 #### [Top](#wiki)
