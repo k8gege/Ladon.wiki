@@ -1,13 +1,14 @@
-## Ladon 5.8 20191214
+## Ladon 6.0 20191224
 ![](https://k8gege.github.io/k8img/Ladon/Dragon.jpg)
 
 [![Author](https://img.shields.io/badge/Author-k8gege-blueviolet)](https://github.com/k8gege) 
-[![Ladon](https://img.shields.io/badge/Ladon-5.5-yellowgreen)](https://github.com/k8gege/Ladon) 
+[![Ladon](https://img.shields.io/badge/Ladon-6.0-yellowgreen)](https://github.com/k8gege/Ladon) 
 [![Bin](https://img.shields.io/badge/Ladon-Bin-ff69b4)](https://github.com/k8gege/Ladon/releases) 
 [![GitHub issues](https://img.shields.io/github/issues/k8gege/Ladon)](https://github.com/k8gege/Ladon/issues) 
 [![Github Stars](https://img.shields.io/github/stars/k8gege/Ladon)](https://github.com/k8gege/Ladon) 
 [![GitHub forks](https://img.shields.io/github/forks/k8gege/Ladon)](https://github.com/k8gege/Ladon)
 [![GitHub license](https://img.shields.io/github/license/k8gege/Ladon)](https://github.com/k8gege/Ladon)
+
 
 
 ### Ladon for Windows
@@ -37,7 +38,7 @@ ID | 主题 |  URL
 8 | PythonLadon | https://github.com/k8gege/PyLadon
 9 | LinuxLadon | https://github.com/k8gege/KaliLadon
 10 | 漏洞演示视频 | https://github.com/k8gege/K8CScan/tree/master/Video
-
+11 | Ladon6.0文档 | https://k8gege.org/p/56393.html
 ### 源码编译
 git clone https://github.com/k8gege/Ladon.git<br>
 使用VS2012或以上版本分别编译.net 3.5、4.0版本EXE<br>
@@ -85,6 +86,7 @@ Ladon.ps1完美兼容win7-win10 PowerShell，不看版本可远程加载实现�
 安装Mono运行库,将KaliLodan改名为Ladon,通过mono执行Ladon即可。
 ```Bash
 apt install mono-runtime
+wget https://github.com/k8gege/Ladon/raw/master/KaliLadon -O Ladon
 mono Ladon 192.168.1.8/24 OnlinePC
 ```
 
@@ -106,6 +108,7 @@ Ladon采用C#研发，程序体积很小500K左右，即便马不行也能上传
 
 ### 特色
 
+扫描流量小<br>
 程序体积小<br>
 功能丰富强大<br>
 程序简单易用<br>
